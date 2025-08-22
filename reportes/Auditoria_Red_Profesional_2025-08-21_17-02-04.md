@@ -1,0 +1,137 @@
+# 🔍 Reporte de Auditoría de Red Profesional
+
+## 📋 Información General del Proyecto
+
+| Parámetro | Valor |
+|-----------|-------|
+| **Fecha de Auditoría** | 2025-08-21 17:01:03 |
+| **Hostname** | YisusCode-Nitro-AN515-55 |
+| **Sistema Operativo** | Ubuntu 24.04.3 LTS |
+| **Interfaz de Red** | wlp0s20f3 |
+| **Gateway** | default via 192.168.1.254 dev wlp0s20f3 proto dhcp src 192.168.1.87 metric 600 |
+| **Herramientas Utilizadas** | Nmap, ARP-Scan, Speedtest-CLI |
+| **Confidencialidad** | Alto - Uso Interno |
+
+---
+
+## 🌐 Resumen Ejecutivo
+
+### 📊 Resumen de Hallazgos
+
+**Dispositivos Encontrados:** 14 dispositivos en la red
+
+**Puertos Abiertos:** 0 puertos detectados
+
+**Test de Velocidad:** No realizado
+
+### 🚨 Puntos Críticos Identificados
+
+1 dispositivos no identificados
+
+---
+
+## 🖥️ Análisis de Dispositivos de Red
+
+### 📈 Estadísticas de Dispositivos
+
+**Total de dispositivos:** 14
+**Dispositivos identificados:** 13
+**Dispositivos no identificados:** 1
+
+### 📋 Tabla Detallada de Dispositivos
+
+| IP | MAC | Fabricante | Tipo Dispositivo | Estado |
+|----|-----|------------|------------------|--------|
+| 192.168.1.64 | 50:0F:F5:9E:05:38 | Tenda Technology,Ltd.Dongguan branch | Router/Dispositivo Red | ✅ Activo |
+| 192.168.1.65 | 1C:90:FF:F4:36:16 | Tuya Smart | Dispositivo IoT | ✅ Activo |
+| 192.168.1.66 | 90:23:5B:75:5C:F8 | Amazon Technologies | Dispositivo IoT/Electrónica | ✅ Activo |
+| 192.168.1.67 | B8:5F:98:C4:41:38 | Amazon Technologies | Dispositivo IoT/Electrónica | ✅ Activo |
+| 192.168.1.68 | 40:F6:BC:13:BC:AA | Amazon Technologies | Dispositivo IoT/Electrónica | ✅ Activo |
+| 192.168.1.72 | 90:31:4B:BC:82:AE | Unknown | Dispositivo No Identificado | ✅ Activo |
+| 192.168.1.73 | 76:4B:93:33:C3:04 | Unknown | Dispositivo No Identificado | ✅ Activo |
+| 192.168.1.77 | 60:1A:C7:DA:0E:41 | Unknown | Dispositivo No Identificado | ✅ Activo |
+| 192.168.1.82 | 6E:21:FF:E5:AB:DF | Unknown | Dispositivo No Identificado | ✅ Activo |
+| 192.168.1.86 | 92:AD:92:A4:38:E6 | Unknown | Dispositivo No Identificado | ✅ Activo |
+| 192.168.1.89 | 56:A2:55:CD:DC:B4 | Unknown | Dispositivo No Identificado | ✅ Activo |
+| 192.168.1.91 | 74:E2:0C:0E:6A:C6 | Amazon Technologies | Dispositivo IoT/Electrónica | ✅ Activo |
+| 192.168.1.254 | 04:A2:22:7A:BE:EA | Arcadyan | Router/Módem | ✅ Activo |
+| 192.168.1.87 | Desconocida | Desconocido | Dispositivo Genérico | ✅ Activo |
+
+
+---
+
+## 🔌 Análisis de Puertos y Servicios
+
+### 📊 Resumen de Puertos
+
+**Puertos escaneados:** 21, 22, 23, 25, 53, 80, 110, 135, 139, 143, 443, 445, 993, 995, 1723, 3306, 3389, 5900, 8080
+**Puertos abiertos:** 0
+**Servicios identificados:** 
+
+### 📋 Detalle de Puertos Abiertos
+
+| Puerto | Servicio | Protocolo | Estado | Riesgo | Recomendación |
+|--------|----------|-----------|--------|--------|---------------|
+
+
+---
+
+## 📡 Análisis de Rendimiento de Red
+
+**Test de Velocidad:** No realizado (speedtest-cli no disponible o error)
+
+---
+
+## 🛡️ Análisis de Seguridad
+
+### 🔒 Evaluación de Vulnerabilidades
+
+**⚠️ Se encontraron 1 dispositivos no identificados.**
+
+
+
+---
+
+## ⚠️ Incidencias y Errores
+
+### 🔴 Errores Críticos
+
+- ❌ Error en escaneo nmap: Comando timeout
+- ❌ Error en test de velocidad: Cannot retrieve speedtest configuration
+ERROR: HTTP Error 403: Forbidden
+
+
+### 🟡 Advertencias
+
+- ✅ No se registraron advertencias
+
+---
+
+## 📝 Recomendaciones y Plan de Acción
+
+### 🎯 Prioridad Alta
+
+- Investigar y identificar dispositivos desconocidos
+
+### 📋 Prioridad Media
+
+- Realizar escaneo de vulnerabilidades más profundo
+- Revisar políticas de firewall
+
+### 💡 Mejoras Continuas
+
+- Implementar monitoreo continuo de red
+- Realizar auditorías periódicas cada 3 meses
+
+---
+
+## 👥 Información de Contacto
+
+**Responsable de Seguridad:** seguridad@empresa.com  
+**Urgencias:** +1-234-567-8900  
+**Siguiente Auditoría Programada:** 2025-11-19  
+
+---
+
+*Este reporte es confidencial y para uso exclusivo del departamento de TI.*
+*Generado automáticamente por Sistema de Auditoría de Red v2.1 - {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}*
